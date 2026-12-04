@@ -28,8 +28,6 @@ weakness    : Curiosity / liking Bleach a bit too much
 
 **"Destruction is the prelude to creation"**
 
-Gosto de testar os limites da segurança de sistemas e encontrar falhas, desde a arquitetura até a rede, e do codigo até a vulnerabilidade. Nenhuma blindagem é infalivel, e se não é infalivel, eu posso e eu vou dar um jeito de atravessar.
-
 PS: Sou um grande entusiasta de Hardware Hacking.
 
 <h2 id="arsenal">02 / arsenal</h2>
